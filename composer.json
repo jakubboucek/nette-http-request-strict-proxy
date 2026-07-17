@@ -1,0 +1,46 @@
+{
+    "name": "jakubboucek/nette-http-request-strict-proxy",
+    "description": "Strict trusted proxy verification for Nette HTTP: trust the connecting proxy (CDN) only when the request carries a valid pre-shared key (PSK) header.",
+    "license": "MIT",
+    "type": "library",
+    "keywords": [
+        "nette",
+        "http",
+        "proxy",
+        "trusted-proxy",
+        "reverse-proxy",
+        "cdn",
+        "cloudflare",
+        "psk",
+        "security"
+    ],
+    "authors": [
+        {
+            "name": "Jakub Bouček",
+            "email": "pan@jakubboucek.cz"
+        }
+    ],
+    "require": {
+        "php": "~8.1",
+        "nette/di": "^3.2",
+        "nette/http": "^3.2",
+        "nette/schema": "^1.2",
+        "nette/utils": "^3.2 || ^4.0"
+    },
+    "require-dev": {
+        "nette/tester": "^2.5",
+        "phpstan/phpstan": "^2.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "JakubBoucek\\HttpStrictProxy\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "scripts": {
+        "phpstan": "phpstan analyze -c phpstan.neon",
+        "test": "tester tests -s -C"
+    }
+}

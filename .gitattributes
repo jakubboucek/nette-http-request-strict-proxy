@@ -1,0 +1,6 @@
+.gitattributes export-ignore
+CLAUDE.md export-ignore
+.gitignore export-ignore
+.github export-ignore
+phpstan.neon export-ignore
+tests export-ignore
